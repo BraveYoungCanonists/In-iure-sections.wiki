@@ -1,0 +1,1 @@
+[Decision c. Burke](http://www.cormacburke.or.ke/node/419) that concerns the effects of a terrorist bombing in Dublin on the discretion of judgement.
