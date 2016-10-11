@@ -1,4 +1,4 @@
-## Defect of effective freedom, not elective freedom
+### Defect of effective freedom, not elective freedom
 
 From  sentence *coram* Stankiewiscz (14 December 2007, *Ius Ecclesiae*, 22 [2010], pp. 111-138):
 
