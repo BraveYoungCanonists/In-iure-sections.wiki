@@ -1,4 +1,4 @@
-# c. 1095, §2
+# c. 1095, 2°
 ## Elements of Discretion of Judgement
 
 From *c*. Turnaturi (with Burke and Huber), 19 Feb. 1998 (in *Monitor ecclesiasticus* 1999/1, pp. 15ff). 
@@ -14,6 +14,8 @@ From *c.* Bottone, 15 May 2003, in *RRT Dec*., 95 (2003), pp. 307-318; trans. in
 Scenario: Petitioner had "doubts" about the other Party and the upcoming wedding, unsure if it was the correct course of action. 
 
 From the sentence: "In judging defect of discretion of judgement in the petitioner, it does not matter whether or not (the Respondent) had pursued the man with love, whether or not she was interested in knowing his financial wealth, what is of interest to us is the behaviour of the petitioner.  While the respondent and her witnesses deny, we know from the petitioner himself and from the witnesses introduced by him that he had begun to doubt the girl’s love because of her character, her cold disposition toward him, because of his fiancée’s excessive attachment to her mother and, consequently, about the appropriateness of contracting marriage with her.  These doubts, if they were really present, are signs of sufficient discretion of judgement in the petitioner because they confirm that he was capable of properly evaluating whether or not it was appropriate to celebrate marriage with that woman.  The doubts about goodness of doing something or not, especially with respect to celebrating marriage, do not cause defect of discretion of judgement, but, on the other hand, they arise from proper critical capacity, which cannot be present without discretion of judgement".
+
+From *ibid.*, n.9: "In order to invalidate marriage, c. 1095, 2° requires grave defect of discretion of judgement, present at the moment consent is exchanged, and it should concern the essential rights and duties of marriage.  Therefore, not any kind of immaturity, or slight defect or anomaly, is sufficient to create the conditions mentioned in the above canon, and much less, imprudence in acting, '[because] the Creator has indeed made marriage possible for ordinary men and women, and therefore, it does not demand that degree of intellectual acumen, long, profound and high level of evaluation which is found only outside of the ordinary realm of daily life and in persons who are above common people' (decision *c*. Colagiovanni, 11 December 1985, in *RRT Dec*., 77 [1985], p. 571, n. 6)."
 
 ### Critical Faculty
 ### Elective Faculty
