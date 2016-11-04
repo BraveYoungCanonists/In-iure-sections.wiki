@@ -9,6 +9,7 @@ Outcome: The decision was in the **negative**.
 
 From the Sentence: "Sufficient discretion of judgment has to do with the object of marriage, namely those rights and obligations to be mutually given and accepted.... A lack of discretion of judgment can arise from dysfunction in the area of intellect or will, but not from insufficient knowledge of every personal and family circumstance, unless it is shown that such absence of knowledge in one or both of the spouses resulted from a disordered psychic constitution or lack of internal freedom. ... it can never be deduced that such absence of knowledge is the same as a lack of discretion.... If the rights and obligations of marriage are to be mutually given and accepted, 'the spouse must, in addition to his own consensual capacity in relation to this giving and accepting, be capable also of critically and suitably considering the marriage state to be established with the other party.' Such assessment will not be lacking merely on account of lack of knowledge of the other party or superficiality in considering the suitability of entering into marriage with the other party, but only when the spouse is unable to do either of these things because of his psychic constitution or immaturity" (nn. 20, 21, 22).
 
+###Doubts before marriage
 From *c.* Bottone, 15 May 2003, in *RRT Dec*., 95 (2003), pp. 307-318; trans. in *Philippine Canonical Forum*, IX (2007), pp. 283-304, n. 19.
 
 Scenario: Petitioner had "doubts" about the other Party and the upcoming wedding, unsure if it was the correct course of action. 
