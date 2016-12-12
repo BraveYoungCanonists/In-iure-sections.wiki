@@ -1,0 +1,2 @@
+## Deceit as matter of natural law
+c. Civili, 8 November 2000, "the opinion that the prescription of canon 1098 refers to the natural law and therefore is applicable to cases contracted before the promulgation of the new Code is growing daily within" the Rota (translation in J. Johnson's article in CLSA Proceedings, 2008, p. 170)
