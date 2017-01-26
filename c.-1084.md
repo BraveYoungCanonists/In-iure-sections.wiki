@@ -1,0 +1,11 @@
+# Historical information
+A very important document, concerning eunuchs and spadones, is the Brief of Sixtus V, _Cum frequenter_, dated June 27th 1587.  It established _verum semen_ as necessary for consummation of marriage.
+
+Lecture notes from the great Mario Ferrante, J.C.D., Rotal Advocate:
+"There was an unequal treatment between men and women, because a reproduction contribution was not required of women. The situation was unchanged until the 30’s of last century, when a dispute between the Sacred Roman Rota and the Sacred Congregation of the Holy Office (today the Sacred Congregation for the Doctrine of Faith) occurred. On February 6th 1935 the Roman Congregation declared that a marriage of those who underwent a irreparable bilateral vasectomy (sterilization) because of unfair Hitler’s laws, could not be prevented [from marrying]. As a consequence of these verdicts, it was necessary to have a formal statement of a new doctrinal and regulatory principle which could go beyond the position of Roman Rota about the _verum semen_ and that could be more corresponding to the personalistic concept of marriage. Such concept, regarded as _intima communitas vitae et amoris coniugalis_, was slowly accepted and then finally consecrated by Council Vatican II."
+The change spoken of is manifested especially in this decree:
+Decree regarding cases in which impotence renders marriage null 
+(Decretum circa impotentiam quae matrimonium dirimit), May 13, 1977
+AAS 69 (1977) 426
+# Ground of impotence despite physical consummation
+“Finally it is to be noted that for the validity of the contract it is required that intercourse take place in a natural and human way. Consequently the depositing of seed within the vagina through the violence of a man, notwithstanding the resistance and intollerable pain of the woman, is not sufficient. For such an inhuman way of acting, even if it results in the physical consummation of the marriage, would not rule out the impediment of impotence; for just as no one is legally bound to undergo a surgical operation which would endanger one’s life, so no one is legally bound to have intercourse which would necessarily involve intolerable pain” (cf. una coram Heard, Mediolanum, diei 30 decembris 1949, apud SRRD, vol. XL, p. 230, n. 8).
