@@ -1,3 +1,6 @@
+## Deceived about what?
+The jurisprudence of the Rota recognizes qualities such as sterility, virginity, pregnancy, lack of mental health, homosexuality, and AIDS to be of a sufficiently serious nature to fulfill the requirement that the quality by its nature gravely disturb the partnership of life.  See SCL I (2005), 403-427: Deceit: Decision coram Turnaturi 22 May 2003 (India). (Sentence) [Canon Law Abstracts 96 2006/2]  On the other hand, "ordinary and universal traits like mere vanity or selfishness, or such mild and relative defects as laziness or lack of sense of humor, cannot be validating qualities under the canon" (coram Burke, 25 October 1990).
+
 ## Deceit as matter of natural law
 c. Civili, 8 November 2000, "the opinion that the prescription of canon 1098 refers to the natural law and therefore is applicable to cases contracted before the promulgation of the new Code is growing daily within" the Rota (translation in J. Johnson's article in CLSA Proceedings, 2008, p. 170)
 
