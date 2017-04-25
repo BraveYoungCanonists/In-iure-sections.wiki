@@ -6,7 +6,7 @@ From  sentence *coram* Stankiewiscz (14 December 2007, *Ius Ecclesiae*, 22 [2010
 
 See also: Defilippi, March 6, 1998, in _Monitor ecclesiasticus_, 125/3 [2000], pp. 470-521; Boccafola, December 13, 1989, in _The Jurist_, 51 [1991], pp. 183-226; Stankiewicz sentence, October 25, 2001; Burke, November 24, 1994.
 
-###Some considerations of so-called latent conditions
+### Some considerations on so-called latent conditions
 
 From Cormac Burke, "Some reflections on canon 1095" _Monitor Ecclesiasticus_ 117 (1992-I), 133-150 (http://www.cormacburke.or.ke/node/272):
 
