@@ -9,7 +9,7 @@ Outcome: The decision was in the **negative**.
 
 From the Sentence: "Sufficient discretion of judgment has to do with the object of marriage, namely those rights and obligations to be mutually given and accepted.... A lack of discretion of judgment can arise from dysfunction in the area of intellect or will, but not from insufficient knowledge of every personal and family circumstance, unless it is shown that such absence of knowledge in one or both of the spouses resulted from a disordered psychic constitution or lack of internal freedom. ... it can never be deduced that such absence of knowledge is the same as a lack of discretion.... If the rights and obligations of marriage are to be mutually given and accepted, 'the spouse must, in addition to his own consensual capacity in relation to this giving and accepting, be capable also of critically and suitably considering the marriage state to be established with the other party.' Such assessment will not be lacking merely on account of lack of knowledge of the other party or superficiality in considering the suitability of entering into marriage with the other party, but only when the spouse is unable to do either of these things because of his psychic constitution or immaturity" (nn. 20, 21, 22).
 
-###Doubts before marriage
+### Doubts before marriage
 From *c.* Bottone, 15 May 2003, in *RRT Dec*., 95 (2003), pp. 307-318; trans. in *Philippine Canonical Forum*, IX (2007), pp. 283-304, n. 19.
 
 Scenario: Petitioner had "doubts" about the other Party and the upcoming wedding, unsure if it was the correct course of action. 
@@ -20,6 +20,7 @@ From *ibid.*, n.9: "In order to invalidate marriage, c. 1095, 2° requires grave
 
 ### Critical Faculty
 ### Elective Faculty
+“I recently insisted on the need to judge correctly causes relative to consensual incapacity (cf. Address to the Roman Rota, 29 January 2009). This question continues to be very timely. Unfortunately incorrect positions still endure, such as that of identifying the discretion of judgement required for the marriage (cf. CIC, can. 1095, n. 2) with the hoped for prudence in the decision to get married, thus confusing an issue of capacity with another which does not undermine the validity since it concerns the level of practical wisdom with which a decision is taken which is, in any case, truly matrimonial. The misunderstanding would be yet more serious were there a wish to assign an invalidating effect to rash decisions made in married life.” (Benedict XVI, 2011 Allocution to the Roman Rota).
 
 ## Essential Rights and Obligation
 (citations to relevant sources)
