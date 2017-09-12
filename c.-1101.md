@@ -1,3 +1,16 @@
+# Simulation _contra bonum sacramenti_
+o A spouse entered marriage while intending to not make the commitment for life. He/she held the conviction that there were certain circumstances which would justify ending the marriage.
+# Simulation _contra bonum prolis_
+o A spouse entered marriage while denying the possibility of procreation either permanently or for a time. In either case, the other spouse did not have the right to request otherwise.
+See c. Giannecchini, Piancenza-Bobbio case, March 28, 1996, in _RRD_, vol 87, pp. 240–251 (grounds set as exclusion of children and of fidelity; negative on both because contrary will at time of the wedding not absolutely proven).  Discussed in Woestman's "Simulation of Marriage Consent" p. 215.
+# Simulation _contra bonum fidei_
+o A spouse entered marriage while intending to not make the commitment to marital fidelity. There was either an absolute openness to infidelity or openness to infidelity under certain circumstances.
+See c. Giannecchini, Piancenza-Bobbio case, March 28, 1996, in _RRD_, vol 87, pp. 240–251 (grounds set as exclusion of children and of fidelity; negative on both because contrary will at time of the wedding not absolutely proven).  Discussed in Woestman's "Simulation of Marriage Consent" p. 215.
+# Simulation _contra bonum coniugum_
+o A spouse entered marriage while intending to inflict harm or not provide for the well-being of his/her spouse.
+# Simulation _contra bonum sacramentalitatis_
+o A spouse entered marriage while rejecting that his/her marriage would be a Christian Sacrament.
+# Total Simulation
 The one who perpetrates total simulation “did not wish to begin with the other party any kind of common life, and the celebration of marriage and the meaning of consent were false and lacking an object; and they were carried out because of other plans contrary to the creation of a partnership of life” (Definitive Sentence _c._ Alwan, _Taurinen._, May 31, 2005: _RRDec_ 97: 269, no. 12).
 
 The plan to simulate totally “is in the one who through the external celebration of the nuptial rite is exclusively directed toward obtaining a purpose entirely different from marriage; and he plans to bind himself only to that [purpose], to the exclusion, therefore, of all the effects of marriage” (Definitive Sentence _c._ Ciani, _Mediolanen._, May 21, 2003: _RRDec_ 95: 321, no. 4).
