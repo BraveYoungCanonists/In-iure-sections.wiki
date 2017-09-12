@@ -3,6 +3,7 @@ o A spouse entered marriage while intending to not make the commitment for life.
 # Simulation _contra bonum prolis_
 o A spouse entered marriage while denying the possibility of procreation either permanently or for a time. In either case, the other spouse did not have the right to request otherwise.
 See c. Giannecchini, Piancenza-Bobbio case, March 28, 1996, in _RRD_, vol 87, pp. 240–251 (grounds set as exclusion of children and of fidelity; negative on both because contrary will at time of the wedding not absolutely proven).  Discussed in Woestman's "Simulation of Marriage Consent" p. 215.
+For the case where a couple plans to have a certain number of children, and then perpetually exclude the conception of further children beyond that number, see the sentence c. Boccafola, 1 June 1995, in Woestman, "Simulation of Marriage Consent", 343, #7.
 # Simulation _contra bonum fidei_
 o A spouse entered marriage while intending to not make the commitment to marital fidelity. There was either an absolute openness to infidelity or openness to infidelity under certain circumstances.
 See c. Giannecchini, Piancenza-Bobbio case, March 28, 1996, in _RRD_, vol 87, pp. 240–251 (grounds set as exclusion of children and of fidelity; negative on both because contrary will at time of the wedding not absolutely proven).  Discussed in Woestman's "Simulation of Marriage Consent" p. 215.
