@@ -1,3 +1,3 @@
-_A compilation of great ripostes in jurisprudence_
+_A compilation of shaming observations and great ripostes in jurisprudence_
 
 1. Always something to consider when weighing the clear confessions of a simulator: “But it is more likely that the petitioner, even in good faith, now attributes to himself what he wants now and not what he wanted and did then, at the time of the marriage” (Definitive Sentence _c._ Giannecchini, _Interamnen.-Narnien.-Amerina_, _Nullitatis matrimonii_, December 18, 1996: _Ius Ecclesiae_ 13 (2001) 117, no. 13).
