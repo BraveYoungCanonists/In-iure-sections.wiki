@@ -1,3 +1,4 @@
 _A compilation of shaming observations and great ripostes in jurisprudence_
 
 1. Always something to consider when weighing the clear confessions of a simulator: “But it is more likely that the petitioner, even in good faith, now attributes to himself what he wants now and not what he wanted and did then, at the time of the marriage” (Definitive Sentence _c._ Giannecchini, _Interamnen.-Narnien.-Amerina_, _Nullitatis matrimonii_, December 18, 1996: _Ius Ecclesiae_ 13 (2001) 117, no. 13).
+2. On the multiplication of grounds approach, we read: “In the heat of obtaining a declaration of nullity of marriage, he cites and exaggerates many grounds, even those whose substance and internal meaning he does not understand, so long as he may reach his goal” (ibid., 117, no. 14).
