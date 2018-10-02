@@ -1,4 +1,4 @@
-#Fidei
+# Fidei
 Error concerning -unity- (if determining error) invalidates marriage, but not error concerning the mutual obligation to fidelity (not as an essential property of marriage, but an essential element of it)
 
 a)    “By a direct exclusion of the right itself;
