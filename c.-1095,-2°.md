@@ -23,18 +23,14 @@ From *ibid.*, n.9: "In order to invalidate marriage, c. 1095, 2° requires grave
 “I recently insisted on the need to judge correctly causes relative to consensual incapacity (cf. Address to the Roman Rota, 29 January 2009). This question continues to be very timely. Unfortunately incorrect positions still endure, such as that of identifying the discretion of judgement required for the marriage (cf. CIC, can. 1095, n. 2) with the hoped for prudence in the decision to get married, thus confusing an issue of capacity with another which does not undermine the validity since it concerns the level of practical wisdom with which a decision is taken which is, in any case, truly matrimonial. The misunderstanding would be yet more serious were there a wish to assign an invalidating effect to rash decisions made in married life.” (Benedict XVI, 2011 Allocution to the Roman Rota).
 
 ## Essential Rights and Obligation
-(citations to relevant sources)
+(This section is a template or outline which is to be filled in.)
 ### *Bonum prolis*
 ### *Bonum fidei*
 ### *Bonum sacramenti*
 ### A disputed question: the *bonum coniugum*
-
-Testing 123
-
 ## Permanent Psychological anomalies
 ### Psychological immaturity
 ### Personality disorders
-### etc...
 
 ## Transient psychological anomalies
 "Likewise, defect of internal freedom can flow from a severe anomaly or psychic disturbance of personality or mental illness, but also from grave psychic or affective immaturity. “Thus, the psycho-affective immaturity or a distorted personality of the contractant can in fact disturb discretion of judgment or diminish the capacity to assume conjugal duties, *but only if they are grave, pre-matrimonial, and really rooted in a mental illness or psychic disorders*” (sent. c. Turnaturi, Ardachaden. 2 December 1999, n.13). Indeed, “As far as the defect of equilibrium is concerned, one should keep in mind that not any defect is sufficient to declare the nullity of marriage, but it should be so great that it renders the contractant incapable of making a free choice of assuming the essential duties flowing from the three goods. Marriage is not the culmination of a maturity that is acquired, but a ‘developmental phase’ in the process of greater maturity that is to be acquired” (sent. c. Pinto, 8 July 1974, in RRT Dec., 66 [1974], p. 501, n. 6) (c. Alwan, April 27, 2010, made available by the CLSA, translated by A. Mendonça).
