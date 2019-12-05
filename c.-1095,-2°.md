@@ -28,6 +28,9 @@ From *ibid.*, n.9: "In order to invalidate marriage, c. 1095, 2° requires grave
 ### *Bonum fidei*
 ### *Bonum sacramenti*
 ### A disputed question: the *bonum coniugum*
+"The "bonum coniugum" would be excluded by the person who marries with the intention of perverting his or her partner: getting him or her to apostatize from the faith, to take up an immoral life, etc. It would no doubt also be held excluded if a person intended to deprive the other party of other aspects of fundamental human dignity, such as his or her physical or moral freedom. Source: http://www.cormacburke.or.ke/node/383
+Kenneth Boccafola describes a person who excludes the bonum coniugum as having "a radical incapacity to establish interpersonal relations." (Sentence of March 12, 1998)
+In a sentence where the marriage was judged null due to an exclusion of the bonum coniugum, we read things like: "soon after the wedding he began to treat her with serious violence." (http://www.cormacburke.or.ke/node/405)
 ## Permanent Psychological anomalies
 ### Psychological immaturity
 ### Personality disorders
