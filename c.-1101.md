@@ -11,6 +11,16 @@ o A spouse entered marriage while intending to not make the commitment to marita
 See c. Giannecchini, Piancenza-Bobbio case, March 28, 1996, in _RRD_, vol 87, pp. 240–251 (grounds set as exclusion of children and of fidelity; negative on both because contrary will at time of the wedding not absolutely proven).  Discussed in Woestman's "Simulation of Marriage Consent" p. 215.
 # Simulation _contra bonum coniugum_
 o A spouse entered marriage while intending to inflict harm or not provide for the well-being of his/her spouse.
+
+The bonum coniugum is an end of marriage (can. 1055; see 'A disputed question: the _bonum coniugum_' under c. 1095, º2). It must be remembered that the failure to achieve an end is not the same thing as the exclusion of the end. On the other hand, the ordination of the marriage to the bonum coniugum _is_ an essential element of marriage (“Ordinatio enim matrimonii ad bonum coniugum est revera elementum essentiale foederis matrimonialis, minime vero finis subiectivus nupturientis” Communicationes 15 (1983) 221), the positive exclusion of which would render the marriage null. “There is no need to positively intend or to wish to include or embrace the ‘ordination to the good of the spouses,’ since this bonum is already included in the object of true marital consent” (SSAT, votum periti 2015, 10).
+
+Cormack Burke on the dynamics of the bonum coniugum as lived in a marriage (http://www.cormacburke.or.ke/node/365):
+* “the ‘good of the spouses’ is achieved not only throught the consolations of married life, but also and especially through its demands” — in other words, the spouses are perfected by confronting difficulties, even those prompted by the imperfections of the other spouse. 
+* “It seems then one should be hesitant before positing any essential obligation on the part of each spouse to contribute equally to the ‘bonum coniugum’. In practice equality of contribution is hard to measure morally, and impossible juridically”. Burke gives as an example a woman who marries a disabled man.
+
+"The "bonum coniugum" would be excluded by the person who marries with the intention of perverting his or her partner: getting him or her to apostatize from the faith, to take up an immoral life, etc. It would no doubt also be held excluded if a person intended to deprive the other party of other aspects of fundamental human dignity, such as his or her physical or moral freedom." (http://www.cormacburke.or.ke/node/383)
+
+In a sentence where the marriage was judged null due to an exclusion of the bonum coniugum, we read things like: "soon after the wedding he began to treat her with serious violence." (http://www.cormacburke.or.ke/node/405)
 # Simulation _contra bonum sacramentalitatis_
 o A spouse entered marriage while rejecting that his/her marriage would be a Christian Sacrament.
 # Total Simulation
