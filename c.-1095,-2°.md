@@ -28,11 +28,16 @@ From *ibid.*, n.9: "In order to invalidate marriage, c. 1095, 2° requires grave
 ### *Bonum fidei*
 ### *Bonum sacramenti*
 ### A disputed question: the *bonum coniugum*
-"The "bonum coniugum" would be excluded by the person who marries with the intention of perverting his or her partner: getting him or her to apostatize from the faith, to take up an immoral life, etc. It would no doubt also be held excluded if a person intended to deprive the other party of other aspects of fundamental human dignity, such as his or her physical or moral freedom. Source: http://www.cormacburke.or.ke/node/383
+
+The bonum coniugum is an end of marriage (can. 1055). Where it stands in relation to the traditional augustinian bona remains a disputed question. On the one hand, some treat it as if it were a fourth good, or something encompassing rights and obligations beyond those contained in the augustinian bona, for instance:
+* “One who is found incapable of communicating with his/her spouse, and one who is found incapable of cooperating in and enjoying sexual relationship with the spouse, and one who is found incapable of either holding a gainful employment by which he/she contributes to the domestic society or of fulfilling at least the ordinary household duties, such as cooking, cleaning the house, doing the laundry, etc., is certainly judged incapable of establishing and sustaining the good of the spouses” (una coram Boccafola, 12 March 1998, RRT Dec. 90 (1998) 218, in A. Mendonça, “Recent Developments”, The Jurist 62)
+* “We are compelled to admit that the property of indissolubility and the good of the spouses (bonum coniugum) can be excluded together by the one, who, in contracting marriage, due to the lack of a healthy conjugal or courtship love, excludes the total and exclusive gifting of self, rejecting the sacrament and gravely offending the dignity of the human person of the partner, thus impending the interpersonal complementarity essential to the marriage.” (una coram Pinto, 9 June 2000, n. 10, in A. Mendonça, “Recent Developments”, The Jurist 62. Emphasis mine.) The aspects unique to the bonum coniugum here being 1) the dignity of the human person, and 2) interpersonal complementarity.
+
+Others, however, see the augustinian schema as accounting in full for the goods of marriage and the rights and obligations it entails, viewing the bonum coniugum as touching on some or all of the contents of the augustinian bona, without adding to them.
+* “While it [the bonum coniugum] has been regarded as a separate, independent bonum from the psychological point of view, that does not mean that the obligations mentioned are actually ontologically different from those contained in the other bona or that they are not subsumed in them” (SSAT, votum periti [2015], 6)
+* “[T]he first thing in marriage which creates the conditions that favor the good of the spouses is acceptance of the augustinian ‘goods’ and respect for the obligations they involve. The ‘bona’, then, which fundamentally characterize marriage, also provide the basic structure on which the ‘bonum coniugum’ can be built” (Cormack Burke, “Married Personalism”, http://www.cormacburke.or.ke/node/365)
 
 Kenneth Boccafola describes a person who excludes the bonum coniugum as having "a radical incapacity to establish interpersonal relations." (Sentence of March 12, 1998, quoted in Mendonca, The Jurist 62 (2002) 378-420.)
-
-In a sentence where the marriage was judged null due to an exclusion of the bonum coniugum, we read things like: "soon after the wedding he began to treat her with serious violence." (http://www.cormacburke.or.ke/node/405)
 ## Permanent Psychological anomalies
 ### Psychological immaturity
 ### Personality disorders
