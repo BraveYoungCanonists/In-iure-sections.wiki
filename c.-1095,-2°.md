@@ -59,6 +59,9 @@ On the relation of this ground to (young) age, see a decision c. Pompedda, 14 No
 
 There are serious difficulties in the realm of circumscribing psycho-affective immaturity because it is not to be confused with an immaturity that is simply juvenile or arising from inexperience or ignorance. According to the commonly recognized principles, the criteria of such an immaturity are: ‘a) an incapacity to subordinate, because of anxiety, one’s passions and sexual desires to reason and will or to overcome internal conflicts; b) the need of parents is such that the person marrying seeks not a spouse but a mother or a father, without being able to attain the integration and union necessary in conjugal life; c) the egoism is such that, when he or she loves others, the person really seeks him or her self, by being concerned only about personal gain; d) irresponsibility for assuming and fulfilling the essential duties of marriage’” (c. Monier, October 27, 2006, Prot. No. 17.557, in Studia canonica, 43 (2009), pp. 243-260, n. 9).
 
+## This ground before the 1983 CIC
+The fontes for 1095 1-3 are just dozens of rotal decisions. There were affirmatives on 1095 2 long before there was a 1095 2.  Provost wrote an article on them in Jurist 54.  See, e.g., coram Pinto 4 Feb 1974.
+
 ## Further Reading
 "Lack of Internal Freedom on Matrimonial Consent: An Analysis of Rotal Jurisprudence and American Decisions" by Jaimes Ponce, JCD
 http://www.lulu.com/shop/jaimes-ponce-jcd/lack-of-internal-freedom-on-matrimonial-consent-an-analysis-of-rotal-jurisprudence-and-american-decisions/paperback/product-20578021.html
