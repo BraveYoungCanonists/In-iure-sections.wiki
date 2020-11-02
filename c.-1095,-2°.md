@@ -50,6 +50,9 @@ Quote from *c.* Bruno, 15 December 1989: "A person lacks sufficient discretion o
 
 [Decision *c.* Burke](http://www.cormacburke.or.ke/node/419) given Nov 24, 1994 that concerns the effects of a terrorist bombing in Dublin on the discretion of judgement.
 
+### Antecedent and Perpetual
+“In order to viciate marital consent, it is not mandatory that incapacity is antecedent and not even perpetual. It is sufficient to prove that incapacity was present at the very moment of manifestation of consent”. C Doran July 1st 1998 in Ius Ecclesiae, 2 (1990) p. 157
+
 ## Pre-marital pregnancy
 On the relation of this ground to pregnancy occurring before marriage, see a sentence available at the CLSA website, viz. that c. Arokiaraj, October 26, 2009, n. 4.  "This is the sense noted in a sentence coram Lopez-Illana: “The circumstances of young age and pregnancy can be said to be a possible sign of defect of discretion of judgment; however taken separately they absolutely are not signs indicative of the absence of valid consent”; certainly “there can be circumstances such as compulsion on the spouses to contract marriage and the psychological effect of pregnancy, which make it possible to override the presumption of validity of the marriage” (sent. c. Lopez-Illana, 14 March 1997, in RRT Dec., 89 [1997] p. 185, n. 5)."
 
