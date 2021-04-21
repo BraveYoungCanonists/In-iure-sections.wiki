@@ -16,3 +16,6 @@ From Cormac Burke, "Some reflections on canon 1095" _Monitor Ecclesiasticus_ 117
 See _Studia Canonica_ 44(2):343-367 by Mary Tarver.
 
 There is also a volume from _Tesi gregoriana_: Pornografia e consenso matrimoniale. La fruizione di pornografia oggi e il suo influsso sul consenso matrimoniale canonico by Emanuele Albanese.
+
+### Alcoholism
+See http://www.cormacburke.or.ke/node/411
