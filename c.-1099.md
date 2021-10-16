@@ -208,6 +208,8 @@ By analogy with explicit exclusion of indissolubility, which is ordinarily judge
 
 However, on the other hand, these reasons or causes leading to invalid consent must necessarily be compared also with the reason for contracting. That is, it is necessary to evaluate how important the spouse, to whom this ground of nullity refers, considered the marriage with the other contracting party. For determination of the will to a merely dissoluble union can only very difficultly be accepted when there is a genuine sense of conjugal love.
 
+See also: Felix Melendez, "Error Determinans: A Ground of Nullity? The Perspective of the Tradition" in Jurist 77 (2021): 1, 103–124.
+
 # Fidei
 Error concerning -unity- (if determining error) invalidates marriage, but not error concerning the mutual obligation to fidelity (not as an essential property of marriage, but an essential element of it)
 
