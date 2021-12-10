@@ -14,7 +14,7 @@ o A spouse entered marriage while intending to inflict harm or not provide for t
 
 The bonum coniugum is an end of marriage (can. 1055; see 'A disputed question: the _bonum coniugum_' under c. 1095, º2). It must be remembered that the failure to achieve an end is not the same thing as the exclusion of the end. On the other hand, the ordination of the marriage to the bonum coniugum _is_ an essential element of marriage (“Ordinatio enim matrimonii ad bonum coniugum est revera elementum essentiale foederis matrimonialis, minime vero finis subiectivus nupturientis” Communicationes 15 (1983) 221), the positive exclusion of which would render the marriage null. “There is no need to positively intend or to wish to include or embrace the ‘ordination to the good of the spouses,’ since this bonum is already included in the object of true marital consent” (SSAT, votum periti 2015, 10).
 
-Cormack Burke on the dynamics of the bonum coniugum as lived in a marriage (http://www.cormacburke.or.ke/node/365):
+Cormac Burke on the dynamics of the bonum coniugum as lived in a marriage (http://www.cormacburke.or.ke/node/365):
 * “the ‘good of the spouses’ is achieved not only throught the consolations of married life, but also and especially through its demands” — in other words, the spouses are perfected by confronting difficulties, even those prompted by the imperfections of the other spouse. 
 * “It seems then one should be hesitant before positing any essential obligation on the part of each spouse to contribute equally to the ‘bonum coniugum’. In practice equality of contribution is hard to measure morally, and impossible juridically”. Burke gives as an example a woman who marries a disabled man.
 
