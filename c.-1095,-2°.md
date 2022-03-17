@@ -67,7 +67,7 @@ Regarding the possibility of incapacity towards one individual, rather than a ge
 “Incapacity must be evaluated in relation to the institute and not to the person. The so-called relative incapacity must be considered as a simple incapacity and not as a real impossibility. Prevailing jurisprudence, which is common in Apostolic Tribunal, in not in favor of the category of relative incapacity, and therefore each party at the moment of consent has to suffer an incapacity, irrespectly of the other party”. (“Absolute praevalens, immo communis Iurisprudentia Nostri Fori Apostolici non favet latiori cathegoriae incapacitatis relativae… unaquaeque pars propria incapacitate laborare debet momento celebrationis matrimonii indipendenter ab altera”) cf. c. Funghini, june 23th 1993, n. 8, in S.R.R. Dec., LXXXV; c. Stankiewicz, december 16th 1994, n. 13 in Monitor Ecclesiasticus, 1997, p. 35.
 
 ## This ground before the 1983 CIC
-The fontes for 1095 1-3 are just dozens of rotal decisions. There were affirmatives on 1095 2 long before there was a 1095 2.  Provost wrote an article on them in Jurist 54.  See, e.g., coram Pinto 4 Feb 1974.
+The fontes for 1095 1-3 are just dozens of rotal decisions. There were affirmatives on 1095 2 long before there was a 1095 2.  See: James H. Provost, “Canon 1095: Past, Present, Future” in _The Jurist_ 54 (1994), 81–112.  See, e.g., coram Pinto 4 Feb 1974.
 
 ## Further Reading
 "Lack of Internal Freedom on Matrimonial Consent: An Analysis of Rotal Jurisprudence and American Decisions" by Jaimes Ponce, JCD
