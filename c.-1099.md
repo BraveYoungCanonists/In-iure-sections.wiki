@@ -1,3 +1,9 @@
+See a sentance coram Stankiewicz in _RRT Dec._, 100 (2016), pp. 397–422, concerning an affirmative judgment on error determining the will (indissolubility) of a Protestant man attempting marriage with a Protestant woman.
+
+Other sources: _c._ Ferreira Pena, 14 November 2008, in _RRT Dec._, 100 (2016), pp. 327-334.  Also _c._  Erlebach, 9 July 1999, in _RRT Dec._, 91.
+
+_Note: the article of Dr. William Daniel that appears below was subsequently published._
+
 # The Sources of Canon 1099 of the CIC
 ## AS INDICATED BY THE APOSTOLIC SEE
 c. 1084; SRR Decisio coram Felici, 13 iul. 1954; SRR Decisio coram Felici, 17 dec. 1957; SRR Decisio coram Filipiak, 23 mar. 1956; SRR Decisio coram Sabattani, 12 nov. 1964; SRR Decisio coram Ewers, 24 feb. 1968; SRR Decisio coram Ewers, 16 maii 1968; SRR Decisio coram Anné, 11 mar. 1975. (Codex Iuris Canonici fontium annotatione et indice analytico-alphabetico auctus, ed. Pontifical Commission for the Authentic Interpretation of the Code of Canon Law (Vatican City: Libreria Editrice Vaticana, 1989) 302.)
@@ -236,5 +242,3 @@ One cannot posit, alongside natural marriage, another model of Christian marriag
 In keeping with what is set out in the Code and with the Papal magisterium, proof of the invalidating influence of the error in question includes establishing the existence of a will which has led to a matrimonial consent lacking essential elements. In judicial practice, in order to prove the invalidating effect of an error iuris, that is, concerning unity, indissolubility or sacramentality, it is not enough: 1) to verify the presence of the error; 2) to prove that the party was “prone to share the contemporary divorce mentality”; and 3) for the judge “to perceive” that the party “had an understanding of marriage far different from the Church’s understanding,” or “could not intend marriage as a communion of life.”
 
 Besides proving the existence of an error, one must prove that the erring person, in one way or another, willed his or her own concrete marriage to be without an essential property or sacramentality. Therefore it must always be proved that the erroneous opinions in question had in the concrete case a determining influence on the will of the party. In this context one must not forget that the will is not determined by understanding alone. In the case of marriage, the state of being in love, for example, by its very nature moves the parties toward a total relationship, including perpetuity and exclusivity. Consequently, even if it is possible that two young people who love each other can have a divorce mentality, this can hardly affect their concrete relationship, which they per se will want to endure, and one must presume that this intention is present at the moment of the celebration of the marriage."
-
-Other sources: _c._  Ferreira Pena, 14 November 2008, in _RRT Dec._, 100 (2016), pp. 327-334.  Also _c._  Erlebach, 9 July 1999, in _RRT Dec._, 91.
