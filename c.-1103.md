@@ -10,3 +10,6 @@
 * Coram de Angelis. Kielcen. November 5, 2003. Studia canonica 40 (2006) 513–523.
 * Coram Sciacca. Neapolitana. February 6, 2004. Studia canonica 40 (2006) 487–500.
 * Coram Erlebach. Lomzen. December 13, 2007. The Canonist 6/1 (2015) 101–113.
+
+## Resources in Latin
+ * Coram Burke, Sentence of November 30, 1989 (metus; aversion); Diocese of Rome, Italy. RRT Dec., 81 (1989), pp. 733-742.
