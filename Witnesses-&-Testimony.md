@@ -7,6 +7,12 @@ English version: Forum 4 (1993) 1: pp. 107-121
 See further:
 Eight witnesss gave evidence in the two instances; six for her and two for him. Six of the eight lived within the immediate area of the Courts. Yet their evidence was sought and received by means of mailed questionnaires.
 (Ibid.)
+disregard for proper procedure was earlier shown by the X Diocese sending a questionnaire directly to her, and not through the Diocese of M (60). It is noteworthy that the latter diocese expressed to the Tribunal of X their surprise at this procedure (57; cf. 60).
+Studia canonica, 25 (1991), pp 193-196
+Since no libellus was sent with the original acts, this was another document that had to be requested from the Tribunal of X. What X subsequently sent does not qualify to be termed a libellus, since it is just the petitioner's answers to a questionnaire
+Studia canonica, 25 (1991), pp. 509-517
+
+(Ibid.)
 disregard for proper procedure was earlier shown by the X Diocese sending a questionnaire directly to her, and not through the Diocese of M (60). It is noteworthy that the latter diocese expressed to the Tribunal of X their surprise at this procedure (57; cf. 60). 
 Studia canonica, 25 (1991), pp 193-196
 Since no libellus was sent with the original acts, this was another document that had to be requested from the Tribunal of X. What X subsequently sent does not qualify to be termed a libellus, since it is just the petitioner's answers to a questionnaire
