@@ -14,6 +14,8 @@ This ground also concerns the “obligation not to do anything against the offsp
 o A spouse entered marriage while intending to not make the commitment to marital fidelity. There was either an absolute openness to infidelity or openness to infidelity under certain circumstances.
 See c. Giannecchini, Piancenza-Bobbio case, March 28, 1996, in _RRD_, vol 87, pp. 240–251 (grounds set as exclusion of children and of fidelity; negative on both because contrary will at time of the wedding not absolutely proven).  Discussed in Woestman's "Simulation of Marriage Consent" p. 215.
 # Simulation _contra bonum coniugum_
+See: _Decisiones seu Sententiae_ vol. CVII (2015), a sentence Youngstonien. coram Cedillo, pp. 511–536 (negative).
+
 The good of the spouses is described as “mutual assistance, affective and intimate integration between [the spouses]” in a sentence coram Heredia Esteban, 29 October 2012, The Canonist vol. 7 No. 1, 124–136, 126.
 
 o E.g.: A spouse entered marriage while intending to inflict harm or not provide for the well-being of his/her spouse.
