@@ -8,7 +8,7 @@ See also: Defilippi, March 6, 1998, in _Monitor ecclesiasticus_, 125/3 [2000], p
 
 ### Some considerations on so-called latent conditions
 
-From Cormac Burke, "Some reflections on canon 1095" _Monitor Ecclesiasticus_ 117 (1992-I), 133-150 (http://www.cormacburke.or.ke/node/272):
+From Cormac Burke, ["Some reflections on canon 1095"](https://web.archive.org/web/20180705034242/http://www.cormacburke.or.ke/node/272) _Monitor Ecclesiasticus_ 117 (1992-I), 133-150:
 
 >If a person has present consensual capacity - sufficient knowledge and will in order to make a free and real choice - then the marriage is valid. Nor is its validity destroyed by some supervening factor that makes the maintenance of the conjugal consortium morally impossible. For consensual incapacity one has to be actually incapable, there and then, of granting essential rights and/or undertaking essential obligations; the latent (or patent) possibility that the person may become incapable, in several years to come, cannot invalidate. Otherwise, no one could validly marry a person with a brain tumour who in five years time will be predictably insane; or (if one accepts that the education of children is an essential obligation) no one could marry someone about to suffer capital punishment, who will never be able to fulfil his or her responsibility for the education of a child that may be born of the brief marital union.
 
