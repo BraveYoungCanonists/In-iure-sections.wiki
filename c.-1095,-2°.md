@@ -35,7 +35,7 @@ The bonum coniugum is an end of marriage (can. 1055). Where it stands in relatio
 
 Others, however, see the augustinian schema as accounting in full for the goods of marriage and the rights and obligations it entails, viewing the bonum coniugum as touching on some or all of the contents of the augustinian bona, without adding to them.
 * “While it [the bonum coniugum] has been regarded as a separate, independent bonum from the psychological point of view, that does not mean that the obligations mentioned are actually ontologically different from those contained in the other bona or that they are not subsumed in them” (SSAT, votum periti [2015], 6)
-* “[T]he first thing in marriage which creates the conditions that favor the good of the spouses is acceptance of the augustinian ‘goods’ and respect for the obligations they involve. The ‘bona’, then, which fundamentally characterize marriage, also provide the basic structure on which the ‘bonum coniugum’ can be built” (Cormack Burke, “Married Personalism”, http://www.cormacburke.or.ke/node/365)
+* “[T]he first thing in marriage which creates the conditions that favor the good of the spouses is acceptance of the augustinian ‘goods’ and respect for the obligations they involve. The ‘bona’, then, which fundamentally characterize marriage, also provide the basic structure on which the ‘bonum coniugum’ can be built” (Cormack Burke, [“Married Personalism”](https://web.archive.org/web/20181023043821/http://www.cormacburke.or.ke/node/365))
 
 Kenneth Boccafola describes a person who excludes the bonum coniugum as having "a radical incapacity to establish interpersonal relations." (Sentence of March 12, 1998, quoted in Mendonca, The Jurist 62 (2002) 378-420.)
 ## Permanent Psychological anomalies
@@ -48,7 +48,7 @@ Kenneth Boccafola describes a person who excludes the bonum coniugum as having "
 Quote from *c.* Bruno, 15 December 1989: "A person lacks sufficient discretion of judgment who, even though endowed with sufficient use of reason, has not attained the matrimonial maturity proportionate to the conjugal business which affects or binds the person’s future life, or whose internal freedom of choice is seriously restrained by reason of an internal disorder of a psychic nature or by peculiar external circumstances." (*Monitor ecclesiasticus*, 2004/1, pp. 383-384). 
 
 
-[Decision *c.* Burke](http://www.cormacburke.or.ke/node/419) given Nov 24, 1994 that concerns the effects of a terrorist bombing in Dublin on the discretion of judgement.
+[Decision *c.* Burke](https://web.archive.org/web/20170630071125/http://www.cormacburke.or.ke/node/419) given Nov 24, 1994 that concerns the effects of a terrorist bombing in Dublin on the discretion of judgement.
 
 ### Antecedent and Perpetual
 “In order to viciate marital consent, it is not mandatory that incapacity is antecedent and not even perpetual. It is sufficient to prove that incapacity was present at the very moment of manifestation of consent”. C Doran July 1st 1998 in Ius Ecclesiae, 2 (1990) p. 157
