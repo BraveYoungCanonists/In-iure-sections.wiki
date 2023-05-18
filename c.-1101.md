@@ -10,6 +10,7 @@ For the case where a couple plans to have a certain number of children, and then
 
 This ground also concerns the “obligation not to do anything against the offspring as well as the right to receive and bring up the offspring within the context of marriage” (Code of Canon Law Annotated, 4th edition, 851).
 
+## On the postponement of children:
 The learned Cormac Burke explains, in a 1995 rotal sentence: “Recent rotal jurisprudence generally accepts that a mutual agreement to postpone actual procreation for a time can be compatible with the true and full exchange of marital rights, and therefore does not in itself invalidate consent (cfr. c. De Jorio, d. 22 iulii 1964: R.R.Dec. vol. 56, p. 643; c. Brennan, d. 19 februarii 1965: vol. 57, p. 170; c. Bejan, d. 10 novembris 1971: vol. 63, p. 857; c. Ewers, d. 8 maii 1971: vol. 63, p. 388; c. Giannecchini, d. 14 ianuarii 1982: vol 74, p. 6; c. Bruno, d. 28 octobris 1983: vol. 75, p. 540; c. Agustoni, d. 7 novembris 1986, n. 3; c. Stankiewicz, d. 28 februarii 1989: vol. 81, p. 165; c. Funghini, d. 17 aprilis 1991: vol. 83, p. 249, etc.)” (Sentence of October 19, 1995, Milan).
 
 ## From a _votum_ by R. Verver on the _educatio prolis_:
