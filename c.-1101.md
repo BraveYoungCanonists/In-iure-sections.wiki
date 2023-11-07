@@ -58,6 +58,10 @@ Archdiocese of Armagh, Ireland. RRT Dec., 84 (1992) pp. 577-586. English: Studia
 "The "bonum coniugum" would be excluded by the person who marries with the intention of perverting his or her partner: getting him or her to apostatize from the faith, to take up an immoral life, etc. It would no doubt also be held excluded if a person intended to deprive the other party of other aspects of fundamental human dignity, such as his or her physical or moral freedom." (Cormac Burke, ["The Bonum Coniugum and the Bonum Prolis"](https://web.archive.org/web/20160614084105/http://www.cormacburke.or.ke/node/383))  E.g. a spouse entered marriage while intending to inflict harm or not provide for the well-being of his/her spouse: In a sentence where the marriage was judged null due to an exclusion of the bonum coniugum, we read things like: "soon after the wedding he began to treat her with serious violence." ([*coram* Burke, November 26, 1992](https://web.archive.org/web/20170630082753/http://www.cormacburke.or.ke/node/405))
 # Simulation _contra bonum sacramentalitatis_
 o A spouse entered marriage while rejecting that his/her marriage would be a Christian Sacrament.
+
+"However, recent jurisprudence also admits direct exclusion of sacramentality, similar to the exclusion of a property or an essential element of marriage. In the end, however, in this as in other cases, the term 'partial simulation' describes only the psychological intention or prospect of the simulator, while in fact the one who simulates, whether totally or partially, actually and really excludes the entire true marriage."
+Boccafola, RRD 96 (2013) 275-284, n. 9
+
 # Total Simulation
 The one who perpetrates total simulation “did not wish to begin with the other party any kind of common life, and the celebration of marriage and the meaning of consent were false and lacking an object; and they were carried out because of other plans contrary to the creation of a partnership of life” (Definitive Sentence _c._ Alwan, _Taurinen._, May 31, 2005: _RRDec_ 97: 269, no. 12).
 
