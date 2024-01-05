@@ -1,0 +1,3 @@
+# Appeals
+A decree coram Erlebach, 22 July 2019, published in _Periodica_ 110 (2021): 145-153, the summary of which reads: “It is illegitimate to confirm on appeal by decree, according to the regulations of Canon 1680 §2, a final judgement which has denied the nullity of the marriage at first instance.
+The decree, which on appeal confirms, according to the regulations of can. 1680 §2, a negative judgement on the nullity of the marriage issued in the first instance, is affected by an irremediable defect of nullity for violation of the constitutive law (in this case, the constitutive law of the institution referred to in the second part of can. 1680 §2).”
