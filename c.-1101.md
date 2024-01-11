@@ -48,7 +48,7 @@ See: _Decisiones seu Sententiae_ vol. CVII (2015), a sentence Youngstonien. cora
 
 The good of the spouses is described as “mutual assistance, affective and intimate integration between [the spouses]” in a sentence coram Heredia Esteban, 29 October 2012, The Canonist vol. 7 No. 1, 124–136, 126.
 
-Augustine Mendonça begin his article “Recent Developments in Rotal Jurisprudence on Exclusion of the Bonum Coniugum,” _The Jurist_ 62 (2002) 378–420, in this way:
+Augustine Mendonça begins his article “Recent Developments in Rotal Jurisprudence on Exclusion of the Bonum Coniugum,” _The Jurist_ 62 (2002) 378–420, in this way:
 > In several of his recent sentences, the Rotal auditor Kenneth Boccafola has repeatedly stated that the ordination of the partnership of the whole
 of life of the spouses is an essential element of marriage. In his sentence of March 12, 1998, he makes the following statement:
 >> "Such a person is totally unfit to offer to his/her partner valid interpersonal relations, to promote the moral, spiritual and social good of the spouses. Interpersonal communication is not reduced to sex only, but it presupposes a capacity to love and to gift oneself, by which several personal goods are shared so that the good of the spouses is fostered and the end of marriage is attained."
