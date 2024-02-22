@@ -32,6 +32,9 @@ With respect to the birth and to the care of offspring after they are born, the 
 
 In a cause coram Raad, the existence of incurable incestuous tendencies would suffice to establish an incapacity to assume the obligations that originate in the ordination of marriage to the educatio prolis (c. Raad, 20 March 1980, in Monitor Ecclesiasticus, 105 [1980], p. 183. In that case, the existence of the aforementioned tendencies were not established). Furthermore, in a number of decisions coram Stankiewicz, the illustrious Prelate Auditor has argued that the ordination of marriage to the educatio prolis – as distinct from the procreatio prolis – is a constitutive element of the bonum prolis (c. Stankiewicz, 23 July 1981, in SRR Dec, 73 [1981], p. 388 and passim. See also c. Stankiewicz, 20 April 1989, in SRR Dec, 81 [1989], pp. 281-288).
 
+## Vasectomy not an indication of nullity for this ground
+“Ad entrambe le parti, dunque, era noto che tutti e due non erano idonei alla procreazione.” Quae verba potissimum excludunt positivum voluntatis actum cum nemo censeatur velle aut excludere id quod certa scientia scit radicaliter obtinere vel parestare non posse (coram Funghini, February 17, 1988, RRDec. LXXX, p. 115, n. 14).
+
 ## Miscellaneous citations regarding the _bonum prolis_:
 o A spouse entered marriage while denying the possibility of procreation either permanently or for a time. In either case, the other spouse did not have the right to request otherwise.
 See c. Giannecchini, Piancenza-Bobbio case, March 28, 1996, in _RRD_, vol 87, pp. 240–251 (grounds set as exclusion of children and of fidelity; negative on both because contrary will at time of the wedding not absolutely proven).  Discussed in Woestman's "Simulation of Marriage Consent" p. 215.
