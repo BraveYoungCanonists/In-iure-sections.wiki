@@ -35,6 +35,8 @@ In a cause coram Raad, the existence of incurable incestuous tendencies would su
 ## Vasectomy not an indication of nullity for this ground
 “Ad entrambe le parti, dunque, era noto che tutti e due non erano idonei alla procreazione.” Quae verba potissimum excludunt positivum voluntatis actum cum nemo censeatur velle aut excludere id quod certa scientia scit radicaliter obtinere vel parestare non posse (coram Funghini, February 17, 1988, RRDec. LXXX, p. 115, n. 14).
 
+"Appellata sententia ad extremum in sua demonstratione vel argumentatione valde debilitatur cum non recte, immo mendose, teneat: 'La questione decisiva e' tuttavia se l'attore abbia desiderato figli'. Iudici e contra, in casu, videndum est num ex actis et probatis constet necne actorem positivo voluntatis actu refutavisse omnem prolem, i.e. prolem in suis principiis." (Ibid.)
+
 ## Miscellaneous citations regarding the _bonum prolis_:
 o A spouse entered marriage while denying the possibility of procreation either permanently or for a time. In either case, the other spouse did not have the right to request otherwise.
 See c. Giannecchini, Piancenza-Bobbio case, March 28, 1996, in _RRD_, vol 87, pp. 240–251 (grounds set as exclusion of children and of fidelity; negative on both because contrary will at time of the wedding not absolutely proven).  Discussed in Woestman's "Simulation of Marriage Consent" p. 215.
