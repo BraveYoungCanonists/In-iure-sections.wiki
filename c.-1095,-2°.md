@@ -1,4 +1,8 @@
 # c. 1095, 2°
+## Description of Incapacity
+
+Regarding the incapacity considered under canon 1095, 2°, it is to be observed that: “The discretion of judgment required in a person to be able to contract marriage, as we read written wisely and pointedly in a sentence coram Pompedda of 14 November 1991, comprises simultaneously the following elements: '1) a sufficient intellectual understanding; 2) sufficient critical evaluation (a) of the contract in itself, (b) of the motives for contracting, and (c) of the very contract as it involves the person of the contractant; 3) sufficient internal freedom a) in evaluating one's motives, that is, in deliberating, and b) in controlling one's internal impulses.'” (coram Defilippi, 19 January 2004; trans. in Studia canonica 40 [2006] 214-215).  This incapacity may be evidently attributable to a diagnosed psychological illness or may be attributable to “a certain specific anomaly of the psychic order [quaedam anomalia specifica ordinis psychici] manifestly evident in the whole complex of the contracting party's persona” (_Defectus Discretionis Iudicii _in “Translations of _Excerpta Argumentorum _volume 106 _Decisiones seu Sententiae_”, RRAO 2023, 83–86).
+
 ## Elements of Discretion of Judgement
 
 From *c*. Turnaturi (with Burke and Huber), 19 Feb. 1998 (in *Monitor ecclesiasticus* 1999/1, pp. 15ff). 
