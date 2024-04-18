@@ -17,6 +17,10 @@ See _Studia Canonica_ 44(2):343-367 by Mary Tarver.
 
 There is also a volume from _Tesi gregoriana_: Pornografia e consenso matrimoniale. La fruizione di pornografia oggi e il suo influsso sul consenso matrimoniale canonico by Emanuele Albanese.
 
+### Homosexuality
+See http://www.cormacburke.or.ke/node/436
+Sentence of July 9, 1998 (Bogotá) (In Iure only) [homosexuality]
+
 ### Alcoholism
 See [*coram* Burke, April 29, 1993](https://web.archive.org/web/20070914171317/http://www.cormacburke.or.ke/node/440) (albeit on c. 1095, 2°).
 
