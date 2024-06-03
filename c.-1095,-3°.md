@@ -13,9 +13,11 @@ From Cormac Burke, ["Some reflections on canon 1095"](https://web.archive.org/we
 >If a person has present consensual capacity - sufficient knowledge and will in order to make a free and real choice - then the marriage is valid. Nor is its validity destroyed by some supervening factor that makes the maintenance of the conjugal consortium morally impossible. For consensual incapacity one has to be actually incapable, there and then, of granting essential rights and/or undertaking essential obligations; the latent (or patent) possibility that the person may become incapable, in several years to come, cannot invalidate. Otherwise, no one could validly marry a person with a brain tumour who in five years time will be predictably insane; or (if one accepts that the education of children is an essential obligation) no one could marry someone about to suffer capital punishment, who will never be able to fulfil his or her responsibility for the education of a child that may be born of the brief marital union.
 
 ### Addiction to pornography
-See _Studia Canonica_ 44(2):343-367 by Mary Tarver.
+See “The effects of pornography addiction on marital consent” _Studia Canonica_ 44(2):343-367 by Mary Tarver.
 
 There is also a volume from _Tesi gregoriana_: Pornografia e consenso matrimoniale. La fruizione di pornografia oggi e il suo influsso sul consenso matrimoniale canonico by Emanuele Albanese.
+
+“The Effects of Pornography on Marriage” by Amanda Zurface in CLSA Proceedings 83 (2021): 96-321
 
 ### Homosexuality
 See https://www.cormacburke.me.ke/node/436.html
