@@ -1,6 +1,11 @@
 # Simulation as distinct from a lie
 Simulation, writes Msgr. Robert Sable, “must not be confused with a mere ‘lie,’ because simulation is rather the discrepancy between the requirements determined in law and the concrete will of the contractants regarding an essential object of matrimony (cf. coram Many, RRDec., III, pp. 16-17, nn. 3-5).”  He goes on to quote one of the classic manuals: “In such a case there are two contradictory acts of the will: for the contractant wills marriage, because hypothetically he/she wishes to enter marriage, and simultaneously does not will because he/she excludes the obligation […].  Therefore the later act [of the will] destroys the former, or, if you prefer, the two contrary [acts of the will] mutually cancel themselves (Cappello, De Sacramentis, III: De matrimonio, Romae, 1923, n. 598, 2)” (coram Sable, July 10th, 2008, Decisiones seu Sententiae, CVII, 2015, p. 427, n. 4).
 
+# Marriage admits of various ends
+In addition to the fines operis (objective/institutional ends of marriage), marriage also validly admits of fines operantis (subjective/personal ends).  In Rotal Jurisprudence we see, 
+
+"And nothing prevents these other personal ends being joined to marital consent of the acting party, provided they do not contradict the substance of marriage or its institutional ends, even if they are based on less noble motives.  For example, a young woman of humble means but eager for a comfortable life may intend to marry a wealthy old man, and indeed, she may do so validly, because the finis operis in no way contradicts the finis operantis.  Indeed, this intention of obtaining advantages—even ultimately of a rich inheritance—is more secure if the marriage she contracts is valid." (Eng. Translation my own, Coram McKay, 9 June 2016, RRT Decisiones, 108 [2023] p. 174)
+
 # Simulation _contra bonum sacramenti_
 o A spouse entered marriage while intending to not make the commitment for life. He/she held the conviction that there were certain circumstances which would justify ending the marriage.
 ## From a _votum_ by Kuettel (for Madison):
