@@ -4,4 +4,4 @@ According to an unpublished summary by William L. Daniel, a causa _Brixiensis_ d
 
 See Augustine Mendonça, “The Effects of Alcohol and Sedative Hypnotic-Anxolytic Drugs Intoxication on Marital Consent: A Case Study,” Studia Canonica 35 (2001) 293-356.
 
-See Patrick S. Morris, "Alcoholism and Marriage Consent" in Studia Cononical 34 (2000) 155-195.
+See Patrick S. Morris, "Alcoholism and Marriage Consent" in Studia Cononica 34 (2000) 155-195.
