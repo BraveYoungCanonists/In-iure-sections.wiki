@@ -90,6 +90,10 @@ Regarding the possibility of incapacity towards one individual, rather than a ge
 ## This ground before the 1983 CIC
 The fontes for 1095 1-3 are just dozens of rotal decisions. There were affirmatives on 1095 2 long before there was a 1095 2.  See: James H. Provost, “Canon 1095: Past, Present, Future” in _The Jurist_ 54 (1994), 81–112.  See, e.g., coram Pinto 4 Feb 1974.
 
-## Further Reading
+## Internal Freedom
+Sentence of April 6, 1995 (Austin) (c. 1095,2)
+https://cormacburke.me.ke/node/423.html
+
+Further reading:
 "Lack of Internal Freedom on Matrimonial Consent: An Analysis of Rotal Jurisprudence and American Decisions" by Jaimes Ponce, JCD
 http://www.lulu.com/shop/jaimes-ponce-jcd/lack-of-internal-freedom-on-matrimonial-consent-an-analysis-of-rotal-jurisprudence-and-american-decisions/paperback/product-20578021.html
