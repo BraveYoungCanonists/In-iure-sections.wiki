@@ -13,3 +13,4 @@
 
 ## Resources in Latin
  * Coram Burke, Sentence of November 30, 1989 (metus; aversion); Diocese of Rome, Italy. RRT Dec., 81 (1989), pp. 733-742.
+ * Coram Burke, Sentence of May 22, 1997 (vis et metus); law section only.
