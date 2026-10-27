@@ -34,7 +34,7 @@ There follows a distinction about elements that belong to the "sphere of the int
 (at n. 5):
 > Proof of any type of partial simulation "occurs according to criteria received from traditional jurisprudence if three elements concur: a judicial and especially extra-judicial confession [...]; credible witnesses from a non-suspect time; a grave and proportionate motive for simulating that is quite distinct from the motive for contracting and, in fact, prevails over it; and antecedent, concomitant, and subsequent circumstances that render the simulation not simply possible, but probably and more plausible" (_coram_ Turnaturi, sentence of June 21, 2007, Mutien.-Nonantulana, A. 87/2007, n. 18)
 
-Finally, three bullet points in this sentence (n. 5) outline instances where "It can be held with moral certainty that the contracting party had excluded the ride to children if the acts establish at least that:" a) procreation contingent on future event; b) persistent insistence on contraception; c) hostile reaction to unwanted pregnancy.
+Finally, three bullet points in this sentence (n. 5) outline instances where "It can be held with moral certainty that the contracting party had excluded the right to children if the acts establish at least that:" a) procreation contingent on future event; b) persistent insistence on contraception; c) hostile reaction to unwanted pregnancy.
 
 See n. 8 of this sentence for discussion of indirect proof and the consideration of the remote cause for simulation; n. 9 for proximate cause of simulation.
 
