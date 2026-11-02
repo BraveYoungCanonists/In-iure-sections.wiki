@@ -1,3 +1,6 @@
+### Credibility
+"But it is more likely that the petitioner, even in good faith, now attributes to himself what he wants now and not what he wanted and did then, at the time of the marriage” (Definitive Sentence c. Giannecchini, Interamnen.-Narnien.-Amerina, Nullitatis matrimonii, December 18, 1996: Ius Ecclesiae 13 (2001) 117, no. 13)
+
 ### Questionnaires
 Several examples can be found in rotal sentence coram Cormac Burke:
 Canons 1558-1571 give detailed norms governing the examination of witnesss in canonical processes. These norms are designed to ensure, as far as possible, that the evidence so collected (and from which the Acts are built up) will be truthful (c. 1562), pertinent to the issue (cc. 1563-64), facilitated by fair questions (c. 1564) and spontaneous answers (c. 1565), normally given orally (c. 1566), in the presence of a notary (c. 1651; cf. cc. 1567-68), and finally signed by the witness, the Judge and the notary (c. 1569). All of this presupposes direct contact between Judge instructor and witness. The seeking of evidence from witnesss by means of questionnaires sent and returned through the postal service respects neither the letter nor the spirit of these norms.
